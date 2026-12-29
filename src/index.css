@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  --color-bg-primary: #080d19;
+  --color-bg-secondary: #101827;
+  --color-bg-card: #111827;
+  --color-azure: #0078d4;
+  --color-azure-light: #3898ec;
+  --color-cyan: #22d3ee;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #080d19;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #080d19;
+    color: #ffffff;
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #22d3ee;
+    outline-offset: 2px;
+  }
+}
+
+/* Surface & Glassmorphism System */
+.surface-card {
+  background: linear-gradient(180deg, rgba(19, 28, 46, 0.78) 0%, rgba(13, 20, 36, 0.88) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+    0 20px 50px -24px rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.surface-card-interactive {
+  background: linear-gradient(180deg, rgba(19, 28, 46, 0.76) 0%, rgba(13, 20, 36, 0.88) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.05),
+    0 16px 40px -24px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition:
+    border-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    background 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.surface-card-interactive:hover {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: linear-gradient(180deg, rgba(23, 34, 56, 0.86) 0%, rgba(15, 23, 42, 0.94) 100%);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.09),
+    0 24px 56px -24px rgba(0, 120, 212, 0.18);
+  transform: translateY(-2px);
+}
+
+.surface-panel {
+  background: rgba(16, 24, 39, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 20%,
+    rgba(0, 120, 212, 0.25) 50%,
+    rgba(255, 255, 255, 0.08) 80%,
+    transparent 100%
+  );
+}
+
+/* Primary & Secondary Button Styles */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.625rem;
+  background: linear-gradient(180deg, #0c84e0 0%, #006cc0 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.24),
+    0 8px 24px -10px rgba(0, 120, 212, 0.65);
+  color: #ffffff;
+  font-weight: 500;
+  transition:
+    background 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(180deg, #1b90ea 0%, #0078d4 100%);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.28),
+    0 12px 28px -10px rgba(0, 120, 212, 0.78);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.625rem;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  color: #f4f4f5;
+  font-weight: 500;
+  backdrop-filter: blur(8px);
+  transition:
+    background 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.085);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080d19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.24);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
+
+/* React Flow Dark Azure Theme Overrides */
+.react-flow {
+  --xy-background-color-default: #0a101f;
+  --xy-edge-stroke-default: rgba(56, 152, 236, 0.55);
+  --xy-edge-stroke-selected-default: #22d3ee;
+  --xy-controls-button-background-color-default: #111b2e;
+  --xy-controls-button-background-color-hover-default: #1a2742;
+  --xy-controls-button-color-default: #e4e4e7;
+  --xy-controls-button-border-color-default: rgba(255, 255, 255, 0.1);
+  --xy-minimap-background-color-default: #0b1222;
+}
+
+.react-flow__controls {
+  border-radius: 0.625rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 28px -12px rgba(0, 0, 0, 0.8);
+}
+
+.react-flow__controls-button {
+  width: 30px;
+  height: 30px;
+}
+
+.react-flow__controls-button svg {
+  fill: currentColor;
+}
+
+.react-flow__minimap {
+  border-radius: 0.625rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.react-flow__edge.animated path {
+  stroke-dasharray: 6 6;
+  animation: rfFlow 1.2s linear infinite;
+}
+
+.react-flow__attribution {
+  background: rgba(8, 13, 25, 0.72) !important;
+  color: rgba(161, 161, 170, 0.6) !important;
+  font-size: 10px !important;
+  border-top-left-radius: 6px;
+}
+
+.react-flow__attribution a {
+  color: rgba(161, 161, 170, 0.75) !important;
+}
+
+@keyframes rfFlow {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Data Flow SVG Animation */
+@keyframes dashStream {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+.animate-dash-stream {
+  stroke-dasharray: 6 8;
+  animation: dashStream 1.8s linear infinite;
+}
+
+/* Print / Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-dash-stream,
+  .react-flow__edge.animated path {
+    animation: none;
+  }
+}

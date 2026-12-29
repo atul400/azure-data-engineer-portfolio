@@ -1,0 +1,94 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6816 >>
+stream
+q 0.031 0.051 0.098 rg 0 706 612 86 re f Q
+q 0.000 0.471 0.831 rg 0 703 612 3 re f Q
+BT /F2 22 Tf 1.000 1.000 1.000 rg 1 0 0 1 48 762 Tm (ATUL SURYAVANSHI) Tj ET
+BT /F1 10.5 Tf 0.130 0.830 0.930 rg 1 0 0 1 48 744 Tm (Azure Data Engineer  |  Azure Databricks  |  PySpark  |  Azure Data Factory) Tj ET
+BT /F1 8.8 Tf 0.820 0.860 0.920 rg 1 0 0 1 48 728 Tm (Mumbai, India   |   atul20498@gmail.com   |   +91-7219418174   |   linkedin.com/in/atulsuryavanshi) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 684 Tm (PROFESSIONAL SUMMARY) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 680 m 564 680 l S Q
+BT /F1 8.9 Tf 0.150 0.190 0.270 rg 1 0 0 1 48 669 Tm (Azure Data Engineer with 4+ years of experience designing and developing scalable cloud-based data engineering solutions.) Tj ET
+BT /F1 8.9 Tf 0.150 0.190 0.270 rg 1 0 0 1 48 657 Tm (Specialized in production-grade ETL/ELT pipelines using Azure Data Factory, Azure Databricks, PySpark, Delta Lake, and) Tj ET
+BT /F1 8.9 Tf 0.150 0.190 0.270 rg 1 0 0 1 48 645 Tm (ADLS Gen2 across banking and insurance financial services platforms. Open to Cloud/Azure Data Engineer roles in Europe.) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 625 Tm (TECHNICAL SKILLS) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 621 m 564 621 l S Q
+BT /F2 8.5 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 611 Tm (Microsoft Azure:) Tj ET
+BT /F1 8.4 Tf 0.200 0.250 0.330 rg 1 0 0 1 150 611 Tm (Azure Data Factory, Azure Databricks, ADLS Gen2, Blob Storage, Azure SQL DB, Key Vault, SHIR, Azure DevOps) Tj ET
+BT /F2 8.5 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 597 Tm (Big Data & Lakehouse:) Tj ET
+BT /F1 8.4 Tf 0.200 0.250 0.330 rg 1 0 0 1 150 597 Tm (Apache Spark, PySpark, Spark SQL, Delta Lake, Medallion Architecture, Batch & Incremental Loading, Data Quality) Tj ET
+BT /F2 8.5 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 583 Tm (Programming & DBs:) Tj ET
+BT /F1 8.4 Tf 0.200 0.250 0.330 rg 1 0 0 1 150 583 Tm (Python, SQL, Bash, REST APIs, JSON  |  SQL Server, MySQL, Azure SQL, Query Optimization, Schema Design) Tj ET
+BT /F2 8.5 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 569 Tm (Engineering Practices:) Tj ET
+BT /F1 8.4 Tf 0.200 0.250 0.330 rg 1 0 0 1 150 569 Tm (ETL/ELT, Watermark Loading, CDC Fundamentals, Deduplication, Reconciliation, Error Handling, CI/CD, Git) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 547 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 543 m 564 543 l S Q
+BT /F2 9.8 Tf 0.070 0.100 0.160 rg 1 0 0 1 48 532 Tm (Data Engineer  |  Kiya.ai  \(Mumbai, India\)) Tj ET
+BT /F2 8.8 Tf 0.000 0.420 0.760 rg 1 0 0 1 474 532 Tm (June 2022 - Present) Tj ET
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 519 Tm (- Built and maintained Azure Data Factory pipelines ingesting customer, account & transaction data into ADLS Gen2.) Tj ET
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 506 Tm (- Implemented Medallion Architecture with Delta Lake managing raw \(Bronze\), cleansed \(Silver\) & curated \(Gold\) layers.) Tj ET
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 493 Tm (- Developed PySpark notebooks in Azure Databricks for cleansing, validation, deduplication, and transformation.) Tj ET
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 480 Tm (- Designed metadata-driven, parameterized ADF ingestion frameworks improving pipeline execution time by ~35%.) Tj ET
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 467 Tm (- Configured Self-Hosted Integration Runtime \(SHIR\) for secure on-premises banking database connectivity to ADF.) Tj ET
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 454 Tm (- Collaborated with business analysts, QA, and source-system teams on UAT validation and data reconciliation.) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 434 Tm (KEY PROJECTS) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 430 m 564 430 l S Q
+BT /F2 9.2 Tf 0.070 0.100 0.160 rg 1 0 0 1 48 419 Tm (1. Digital Banking Customer and Account Data Platform) Tj ET
+BT /F2 8.1 Tf 0.300 0.360 0.450 rg 1 0 0 1 54 407 Tm (Tech: ADF, Azure Databricks, PySpark, ADLS Gen2, Delta Lake, SQL, Python, SHIR) Tj ET
+BT /F1 8.4 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 395 Tm (- Consolidated SQL Server, REST APIs, and flat files into Bronze/Silver/Gold Delta Lake layers for analytics.) Tj ET
+BT /F1 8.4 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 383 Tm (- Delivered metadata-driven parameterized pipelines \(~35% faster execution\) and reusable ingestion components.) Tj ET
+BT /F2 9.2 Tf 0.070 0.100 0.160 rg 1 0 0 1 48 367 Tm (2. Automated Insurance Claims and Policy Data Platform) Tj ET
+BT /F2 8.1 Tf 0.300 0.360 0.450 rg 1 0 0 1 54 355 Tm (Tech: ADF, Azure Databricks, PySpark, ADLS Gen2, Delta Lake, Azure Key Vault, RBAC) Tj ET
+BT /F1 8.4 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 343 Tm (- Implemented error-handling and quarantine storage \(~40% lower maintenance overhead\) with event-driven triggers.) Tj ET
+BT /F1 8.4 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 331 Tm (- Secured sensitive data with Key Vault/RBAC; cut compute costs ~20% via Spark config & cluster autoscaling.) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 309 Tm (CERTIFICATIONS) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 305 m 564 305 l S Q
+BT /F1 8.6 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 294 Tm (- Microsoft Certified: Azure Data Engineer Associate \(DP-203\)  -  Certified) Tj ET
+BT /F1 8.6 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 281 Tm (- Databricks Certified Data Engineer Associate  -  In Progress) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 261 Tm (EDUCATION) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 257 m 564 257 l S Q
+BT /F2 8.8 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 246 Tm (PG Diploma in Advanced Computing  |  C-DAC, Mumbai) Tj ET
+BT /F2 8.6 Tf 0.000 0.420 0.760 rg 1 0 0 1 528 246 Tm (69.50%) Tj ET
+BT /F2 8.8 Tf 0.120 0.160 0.230 rg 1 0 0 1 48 232 Tm (Bachelor of Engineering in Mechanical Engineering  |  Shivaji University) Tj ET
+BT /F2 8.6 Tf 0.000 0.420 0.760 rg 1 0 0 1 528 232 Tm (80.19%) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 212 Tm (RECOGNITION & ACHIEVEMENTS) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 208 m 564 208 l S Q
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 197 Tm (- Startup Mahakumbh 2024 Representative: Showcased enterprise data & VR solutions to senior government officials,) Tj ET
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 54 185 Tm (  including former Railway Minister Shri Piyush Goyal.) Tj ET
+BT /F2 9.5 Tf 0.000 0.420 0.760 rg 1 0 0 1 48 165 Tm (INTERNATIONAL CAREER INTEREST) Tj ET
+q 0.800 0.850 0.910 RG 0.6 w 48 161 m 564 161 l S Q
+BT /F1 8.5 Tf 0.150 0.190 0.270 rg 1 0 0 1 48 150 Tm (Exploring Azure Data Engineer & Cloud Data Engineer opportunities in Europe \(Germany, Netherlands, Ireland, Sweden, Denmark\).) Tj ET
+BT /F1 7.2 Tf 0.450 0.500 0.580 rg 1 0 0 1 48 118 Tm (Portfolio snapshot generated from provided profile details. Replace public/resume.pdf with latest full CV as needed.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7270
+%%EOF
